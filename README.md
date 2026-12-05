@@ -38,6 +38,14 @@ python3 -m steward sync --repo OWNER/REPOSITORY --dry-run
 
 The metadata scores are heuristic, not evidence that generated claims are accurate. A header-check result reflects the files and rules checked, not the quality or safety of a project.
 
+## Live Verification Proof
+
+Verbatim unit test run (`python3 -B -m unittest discover -s tests -v`, 27 tests passing):
+
+<p align="center">
+  <img src="assets/live-run-screenshot.png" alt="Live Verification Proof — GitHub Portfolio Steward unittest run (27 tests OK)" width="860">
+</p>
+
 ## Visual Walkthrough & Diagnostics
 
 <p align="center">
